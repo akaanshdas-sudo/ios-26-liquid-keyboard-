@@ -1,0 +1,6 @@
+{
+  "name": "iOS Glass Keyboard",
+  "description": "A premium Android IME with iOS 26 glassmorphism UI, real blur effects, and complete offline predictive typing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
